@@ -1,0 +1,25 @@
+name: "NOTT Nótt"
+accent: "#F43F5E"
+cursor: "#F43F5E"
+background: "#151517"
+foreground: "#ECECF0"
+details: darker
+terminal_colors:
+  normal:
+    black: "#2B2B2F"
+    red: "#FD7D55"
+    green: "#71E5AC"
+    yellow: "#F6D768"
+    blue: "#99C1FD"
+    magenta: "#FD86A6"
+    cyan: "#61EDED"
+    white: "#ECECF0"
+  bright:
+    black: "#828FA1"
+    red: "#FD9C7E"
+    green: "#7DF9BC"
+    yellow: "#FEEBA7"
+    blue: "#B6D3FE"
+    magenta: "#FDA5BA"
+    cyan: "#7DFEFE"
+    white: "#FFFFFF"
