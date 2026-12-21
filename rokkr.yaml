@@ -1,0 +1,25 @@
+name: "NOTT Rökkr"
+accent: "#F43F5E"
+cursor: "#F43F5E"
+background: "#242424"
+foreground: "#EEEEEE"
+details: darker
+terminal_colors:
+  normal:
+    black: "#363636"
+    red: "#FD7D55"
+    green: "#71E5AC"
+    yellow: "#F6D768"
+    blue: "#99C1FD"
+    magenta: "#FD86A6"
+    cyan: "#61EDED"
+    white: "#EEEEEE"
+  bright:
+    black: "#8F9CAE"
+    red: "#FD9C7E"
+    green: "#7DF9BC"
+    yellow: "#FEEBA7"
+    blue: "#B6D3FE"
+    magenta: "#FDA5BA"
+    cyan: "#7DFEFE"
+    white: "#FFFFFF"
